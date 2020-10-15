@@ -9,8 +9,8 @@
 
 **October 6, 2020**
 
-bq. “We are at the very point in time when a 400-year old age is dying and another is struggling to be born - a shifting of culture, science, society, and institutions enormously greater than the world has ever experienced. Ahead, the possibility of the regeneration of individuality, liberty, community and ethics such as the world has never known....”
-bq.              — Dee Hock, Visa founder of the world’s largest payment network
+>  “We are at the very point in time when a 400-year old age is dying and another is struggling to be born - a shifting of culture, science, society, and institutions enormously greater than the world has ever experienced. Ahead, the possibility of the regeneration of individuality, liberty, community and ethics such as the world has never known....”
+>              — Dee Hock, Visa founder of the world’s largest payment network
 
 
 ## Abstract
