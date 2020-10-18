@@ -5,7 +5,7 @@
 # White Paper
 
                          
-  Marlene Veum | Abhir Elandasserry | Tevo Saks | Prasad Kumkar |  Cedric Gin |  Kristine Mallari
+  Marlene Veum | Abhir Elandasserry | Tevo Saks | Prasad Kumkar | Kristine Mallari
 
 **October 6, 2020**
 
