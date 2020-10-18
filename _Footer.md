@@ -1,7 +1,8 @@
 ## https://github.com/bchainify/wyvote2020 Apps that we built
-** [Election Official Admin Portal](https://admin.bchainify.dev)
 
-*** [Authorized Voter Portal](https://voter.bchainify.com)
+[Election Official Admin Portal](https://admin.bchainify.dev)
+
+[Authorized Voter Portal](https://voter.bchainify.com)
 
 ***
 
