@@ -20,7 +20,7 @@ _We present WYVote2021 and Beyond! a design proposal for establishing the best s
 
 ***
 ## What it Does
-What it does
+
 * Election officials create a smart contract for a tokenized election ballot.
 * The Election Official smart contract owner adds candidates to the election ballot
 * The Election Official smart contract owner adds authorized voters so they can vote on the election ballot
