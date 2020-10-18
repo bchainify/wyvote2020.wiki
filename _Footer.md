@@ -8,11 +8,16 @@
 
 ## Developer Demos
 
+**Kristine Mallari** UI/UX Project Development
+
 **Abhir Elandasserry** Frontend Admin Portal
 
 **Prasad Kumkar**  Frontend Voter Portal
 
 **Marlene Veum** Backend SIMBA Chain Blockchain services
+
+**Tevo Saks** Marlowe Smart Contract Development for #Blockchain-for-social-good
+
 
 ***
 ## Resources
