@@ -12,7 +12,7 @@
 
 **Abhir Elandasserry** Frontend Admin Portal
 
-**Prasad Kumkar**  Frontend Voter Portal
+**Prasad Kumkar**  [Frontend Voter Portal](https://bchainify.github.io/wyvote2020-voter/)
 
 **Marlene Veum** Backend SIMBA Chain Blockchain services
 
