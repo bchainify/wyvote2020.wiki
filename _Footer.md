@@ -8,7 +8,7 @@
 
 ## Developer Demos
 
-**Kristine Mallari** | WyoHackathon 2020 Devpost Project
+**Kristine Mallari** | [WyoHackathon 2020 Devpost Project](https://www.youtube.com/watch?v=28A-OsvN0aA&feature=youtu.be )
 
 **Abhir Elandasserry** Frontend Admin Portal
 
