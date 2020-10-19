@@ -22,7 +22,7 @@
 ***
 ## Resources
 
-**[Whitepaper WyVote2021 & Beyond](https://github.com/bchainify/wyvote2020/blob/main/src/assets/img/whitepaper-wyvote2021&beyond.pdf)**
+**[Whitepaper WyVote2021 & Beyond](https://github.com/bchainify/wyvote2020/blob/main/mktg/Whitepaper-WyVote2021%20%26%20Beyond.pdf)**
 
 **[Devpost Project - WYVote 2021 & Beyond!](https://devpost.com/software/wyvote2020-cjaqm2)**
 
