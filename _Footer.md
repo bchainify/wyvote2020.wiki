@@ -14,9 +14,9 @@
 
 ****Prasad Kumkar****  | [Frontend Voter Portal](https://bchainify.github.io/wyvote2020-voter/)
 
-**Marlene Veum** Backend SIMBA Chain Blockchain services
+**Marlene Veum**  | Backend SIMBA Chain Blockchain services
 
-**Tevo Saks** Marlowe Smart Contract Development for #Blockchain-for-social-good
+**Tevo Saks**  | Marlowe Smart Contract Development for #Blockchain-for-social-good
 
 
 ***
