@@ -12,7 +12,7 @@
 
 **Abhir Elandasserry** | [Frontend Admin Portal](https://github.com/bchainify/wyvote2020/blob/main/mktg/election_official_demo.gif)
 
-****Prasad Kumkar & Cedric Gin****  | [Frontend Voter Portal](https://bchainify.github.io/wyvote2020-voter/)
+****Prasad Kumkar & Cedric Gin****  | [Frontend Voter Portal](https://github.com/bchainify/wyvote2020/blob/main/README.md)
 
 **Marlene Veum**  | [Backend SIMBA Chain Blockchain services](https://www.youtube.com/embed/Epa7WGws2hg)
 
