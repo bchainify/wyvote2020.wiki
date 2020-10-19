@@ -16,7 +16,7 @@
 
 **Marlene Veum**  | Backend SIMBA Chain Blockchain services
 
-**Tevo Saks**  | Marlowe Smart Contract Development for #Blockchain-for-social-good
+**Tevo Saks**  | [Marlowe Smart Contract Development for #Blockchain-for-social-good](https://github.com/bchainify/wyvote2020/blob/main/mktg/marlowe-smart-contract-development.png)
 
 
 ***
