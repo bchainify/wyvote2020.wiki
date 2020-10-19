@@ -8,7 +8,7 @@
 
 ## Developer Demos
 
-**Kristine Mallari** UI/UX Project Development
+**Kristine Mallari** | WyoHackathon 2020 Devpost Project
 
 **Abhir Elandasserry** Frontend Admin Portal
 
