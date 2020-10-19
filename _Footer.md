@@ -10,7 +10,7 @@
 
 **Kristine Mallari** | [WyoHackathon 2020 Devpost Project](https://www.youtube.com/watch?v=1TnrxD-U_cE&feature=youtu.be)
 
-**Abhir Elandasserry** Frontend Admin Portal
+**Abhir Elandasserry** | [Frontend Admin Portal](https://github.com/bchainify/wyvote2020/blob/main/mktg/election_official_demo.gif)
 
 ****Prasad Kumkar****  | [Frontend Voter Portal](https://bchainify.github.io/wyvote2020-voter/)
 
